@@ -1,0 +1,23 @@
+{
+  "episode": "ep002_tts_only",
+  "jobs": [
+    {
+      "suffix": "en",
+      "language": "English",
+      "ref_audio": "ref_voice_en.wav",
+      "ref_text": "When a machine learns to speak about silence, does it know what it cannot hear?",
+      "segments": [
+        {
+          "scene": 1,
+          "text": "Everyone talks about what artificial intelligence will soon be able to do.",
+          "pause_sec": 0.9
+        },
+        {
+          "scene": 1,
+          "text": "Almost no one asks what happens to us in the process.",
+          "pause_sec": 1.3
+        }
+      ]
+    }
+  ]
+}
